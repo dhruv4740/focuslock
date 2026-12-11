@@ -17,9 +17,13 @@ application backend server and no browser extension**.
    - `todos` — shared task list
 
 2. **Android client** (`android/`, Kotlin)
-   - Accessibility service detects target-app foreground changes (event-driven,
-     no polling). It **does** read window content, but only inside Instagram and
-     YouTube and only to match reel/short view IDs — see "Reels & Shorts" below.
+   - With the `WRITE_SECURE_SETTINGS` grant, a usage-stats poller in
+     `UsageMonitorService` detects foreground app changes and the Accessibility
+     service runs only while a reel surface is in front (see "On-demand
+     accessibility" below); without it the service stays on and its events are
+     the foreground signal. The service reads window content only
+     inside Instagram and YouTube to match reel and short view IDs (see "Reels &
+     Shorts" below).
    - `UsageMonitorService` tracks minutes, shows friction/lock/timer overlays,
      and enforces limits; falls back to a local minute counter when offline.
    - Device admin discourages uninstallation while a block is active.
