@@ -58,7 +58,7 @@ Use one semver number per release, tagged `vX.Y.Z` on GitHub.
 The Android updater compares the release tag to the installed `versionName`.
 electron-updater compares the desktop `version` to the release's `latest.yml`.
 
-## Manual release process (current)
+## Manual release process (fallback)
 
 From a clean working tree on `main`:
 
@@ -133,21 +133,36 @@ Rollout order:
 Rollback: redeploy the previous (permissive) rules file from git history — no
 data migration is needed either direction.
 
-## Future scope — GitHub Actions CI (not built yet)
+## Automated release (GitHub Actions)
 
-Goal: `git tag v0.3.0 && git push --tags` → CI builds both artifacts and
-publishes the release automatically, so neither building app touches a PC.
+`.github/workflows/release.yml` runs when a `v*` tag is pushed. It runs both
+test suites, builds the signed APK (plus its `.sha256`) on Linux and the NSIS
+installer (plus `latest.yml`) on Windows, then creates the GitHub Release with
+all four files. This replaces the manual process above.
 
-Sketch:
-- Workflow on `push: tags: ['v*']`.
-- Job 1 (ubuntu): set up JDK 17 + Android SDK, `./gradlew assembleRelease`
-  (needs a release signing keystore stored as encrypted secrets), upload APK.
-- Job 2 (windows): `npm ci` + `npx electron-builder --win nsis --publish always`
-  with `GH_TOKEN` from `secrets.GITHUB_TOKEN`.
-- Both jobs attach assets to the same release for the tag.
+Repository secrets it needs (Settings, Secrets and variables, Actions):
 
-Decision deferred by the maintainer: manual releases for now; revisit CI when
-release frequency justifies the signing-key setup.
+| Secret | Value |
+|--------|-------|
+| `KEYSTORE_BASE64` | the keystore file as one line of base64 |
+| `KEYSTORE_STORE_PASSWORD` | keystore password |
+| `KEYSTORE_KEY_ALIAS` | key alias, for example `focuslock` |
+| `KEYSTORE_KEY_PASSWORD` | key password |
+
+Make `KEYSTORE_BASE64` a single line. In PowerShell:
+
+```
+[Convert]::ToBase64String([IO.File]::ReadAllBytes("android\app\focuslock.jks")) | gh secret set KEYSTORE_BASE64
+```
+
+On Linux or macOS: `base64 -w0 android/app/focuslock.jks | gh secret set KEYSTORE_BASE64`
+(on macOS use `base64 -i android/app/focuslock.jks`).
+Output from `certutil -encode` adds header lines; the workflow strips those
+and Windows line endings, but a single line is the safe form.
+
+To release: bump the versions listed under Versioning so the Android
+`versionName`, the agent's `version` and the tag all match, commit, then
+`git tag vX.Y.Z && git push origin vX.Y.Z`.
 
 ## Windows installer code signing (deferred)
 
