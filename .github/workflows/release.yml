@@ -19,14 +19,39 @@ jobs:
           distribution: temurin
           java-version: '17'
 
+      # Secrets go through env vars, not ${{ }} inside the script, so a
+      # password containing quotes or $ cannot break the shell line.
       - name: Write keystore.properties from secrets
         working-directory: android
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          STORE_PASSWORD: ${{ secrets.KEYSTORE_STORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEYSTORE_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEYSTORE_KEY_PASSWORD }}
         run: |
-          echo "${{ secrets.KEYSTORE_BASE64 }}" | base64 -d > app/focuslock.jks
-          echo "storeFile=focuslock.jks" > keystore.properties
-          echo "storePassword=${{ secrets.KEYSTORE_STORE_PASSWORD }}" >> keystore.properties
-          echo "keyAlias=${{ secrets.KEYSTORE_KEY_ALIAS }}" >> keystore.properties
-          echo "keyPassword=${{ secrets.KEYSTORE_KEY_PASSWORD }}" >> keystore.properties
+          for name in KEYSTORE_BASE64 STORE_PASSWORD KEY_ALIAS KEY_PASSWORD; do
+            if [ -z "${!name}" ]; then
+              echo "::error::Release signing secret for $name is empty or not set"
+              exit 1
+            fi
+          done
+          # Tolerate a value pasted with Windows line endings or produced by
+          # `certutil -encode` (BEGIN/END header lines): keep only the base64 body.
+          printf '%s\n' "$KEYSTORE_BASE64" | grep -v -- '-----' | tr -d ' \t\r\n' | base64 -d > app/focuslock.jks
+          if [ ! -s app/focuslock.jks ]; then
+            echo "::error::KEYSTORE_BASE64 did not decode to a keystore"
+            exit 1
+          fi
+          # Fail here, with a clear message, if the store password is wrong.
+          keytool -list -keystore app/focuslock.jks -storepass "$STORE_PASSWORD" > /dev/null
+          # java.util.Properties treats a backslash as an escape character.
+          esc() { printf '%s' "${1//\\/\\\\}"; }
+          {
+            echo "storeFile=focuslock.jks"
+            echo "storePassword=$(esc "$STORE_PASSWORD")"
+            echo "keyAlias=$(esc "$KEY_ALIAS")"
+            echo "keyPassword=$(esc "$KEY_PASSWORD")"
+          } > keystore.properties
 
       - name: Ensure gradlew is executable
         working-directory: android
