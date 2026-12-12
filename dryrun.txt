@@ -1,0 +1,730 @@
+﻿=== 1. Preflight
+  running programs that could hold files open: claude (10952), claude (12892), claude (14560), claude (14876), claude (17820), claude (2116), claude (3020), claude (3232), claude (4484), claude (5012), claude (6540), claude (8012), node (10340)
+  ok: all sources found, no destination exists
+
+=== 2. Backup -> C:\Users\hp\pre-move-backup-20261122
+  278 config/session files, Windows task XML, shortcuts (each file is copied right before it changes)
+
+=== 3. Pause Windows task AntigravityTraderAuto
+  current state: Ready
+
+=== 4. Move 108 folders
+  C:\Users\hp\OneDrive\Desktop\DarkSentinel
+      -> C:\dev\collab\DarkSentinel
+  C:\Users\hp\OneDrive\Documents\rsr_website
+      -> C:\dev\collab\rsr_website
+  C:\Users\hp\kharghar-hacks
+      -> C:\dev\collab\kharghar-hacks
+  C:\Users\hp\Downloads\beyond_hosted\beyond_hosted
+      -> C:\dev\collab\beyond_hosted
+  C:\Users\hp\OneDrive\Documents\GitHub\Vision_website
+      -> C:\dev\collab\Vision_website
+  C:\Users\hp\Downloads\final_hexfence (2)\final_hexfence\hexfence_merged
+      -> C:\dev\collab\hexfence
+  C:\Users\hp\Crane_sim_leveldesign
+      -> C:\dev\collab\crane-sim
+  C:\Users\hp\OneDrive\Documents\crane sim
+      -> C:\dev\collab\crane-sim\blender
+  C:\Users\hp\OneDrive\Desktop\internship
+      -> C:\dev\internship\job-hunt
+  C:\Users\hp\OneDrive\Desktop\outreach
+      -> C:\dev\internship\blink_email_automation
+  C:\Users\hp\OneDrive\Desktop\linkbuilding
+      -> C:\dev\internship\linkbuilding
+  C:\Users\hp\OneDrive\Desktop\reddit chrome extension
+      -> C:\dev\internship\reddit-growth-copilot
+  C:\Users\hp\OneDrive\Documents\reddit_account_creation
+      -> C:\dev\internship\reddit_account_creation
+  C:\Users\hp\OneDrive\Documents\reddit-personal-dashboard
+      -> C:\dev\internship\reddit-personal-dashboard
+  C:\Users\hp\Documents\antigravity\silly-heisenberg
+      -> C:\dev\college\wp2lab
+  C:\Users\hp\Documents\antigravity\noble-davinci
+      -> C:\dev\college\somaiyasat-dashboard
+  C:\Users\hp\Documents\antigravity\adventurous-pythagoras
+      -> C:\dev\college\wp2lab-experiments\adventurous-pythagoras
+  C:\Users\hp\Documents\antigravity\agitated-volta
+      -> C:\dev\college\wp2lab-experiments\agitated-volta
+  C:\Users\hp\Documents\antigravity\beautiful-noether
+      -> C:\dev\college\wp2lab-experiments\beautiful-noether
+  C:\Users\hp\Documents\antigravity\blissful-faraday
+      -> C:\dev\college\wp2lab-experiments\blissful-faraday
+  C:\Users\hp\Documents\antigravity\blissful-meitner
+      -> C:\dev\college\wp2lab-experiments\blissful-meitner
+  C:\Users\hp\Documents\antigravity\blissful-salk
+      -> C:\dev\college\wp2lab-experiments\blissful-salk
+  C:\Users\hp\Documents\antigravity\brave-noether
+      -> C:\dev\college\wp2lab-experiments\brave-noether
+  C:\Users\hp\Documents\antigravity\delightful-pythagoras
+      -> C:\dev\college\wp2lab-experiments\delightful-pythagoras
+  C:\Users\hp\Documents\antigravity\epic-pascal
+      -> C:\dev\college\wp2lab-experiments\epic-pascal
+  C:\Users\hp\Documents\antigravity\happy-hopper
+      -> C:\dev\college\wp2lab-experiments\happy-hopper
+  C:\Users\hp\Documents\antigravity\optimistic-goodall
+      -> C:\dev\college\wp2lab-experiments\optimistic-goodall
+  C:\Users\hp\Documents\antigravity\psgen
+      -> C:\dev\college\wp2lab-experiments\psgen
+  C:\Users\hp\Documents\antigravity\quirky-maxwell
+      -> C:\dev\college\wp2lab-experiments\quirky-maxwell
+  C:\Users\hp\Documents\antigravity\sharp-bardeen
+      -> C:\dev\college\wp2lab-experiments\sharp-bardeen
+  C:\Users\hp\mongodb-local
+      -> C:\dev\college\mongodb-local
+  C:\Users\hp\OneDrive\Desktop\tomatoapp
+      -> C:\dev\college\tomatoapp
+  C:\Users\hp\OneDrive\Desktop\wp2
+      -> C:\dev\college\wp2
+  C:\Users\hp\OneDrive\Desktop\random sites\wp2expt
+      -> C:\dev\college\wp2expt
+  C:\Users\hp\OneDrive\Desktop\mlminiproj
+      -> C:\dev\college\mlminiproj
+  C:\Users\hp\OneDrive\Documents\dsa
+      -> C:\dev\college\dsa
+  C:\Users\hp\OneDrive\Documents\C programs
+      -> C:\dev\college\c-programs
+  C:\Users\hp\OneDrive\Documents\cpp programs
+      -> C:\dev\college\cpp-programs
+  C:\Users\hp\OneDrive\Documents\cpp experiments
+      -> C:\dev\college\cpp-experiments
+  C:\Users\hp\OneDrive\Documents\personal c programs
+      -> C:\dev\college\personal-c-programs
+  C:\Users\hp\OneDrive\Documents\PIC experiments
+      -> C:\dev\college\pic-experiments
+  C:\Users\hp\OneDrive\Documents\EEEE
+      -> C:\dev\college\eeee
+  C:\Users\hp\OneDrive\Documents\LTspice
+      -> C:\dev\college\ltspice
+  C:\Users\hp\OneDrive\Documents\webdev
+      -> C:\dev\college\webdev
+  C:\Users\hp\Academic Archive
+      -> C:\dev\college\academic-archive
+  C:\Users\hp\OneDrive\Desktop\New folder
+      -> C:\dev\college\labs-misc
+  C:\Users\hp\Linux_Experiment
+      -> C:\dev\college\linux-experiment
+  C:\Users\hp\OneDrive\Desktop\Final_Submission_IA2
+      -> C:\dev\college\final-submission-ia2
+  C:\Users\hp\OneDrive\Desktop\random sites\portfolio
+      -> C:\dev\projects\portfolio-room
+  C:\Users\hp\pf-askfix
+      -> C:\dev\projects\portfolio-room-worktrees\pf-askfix
+  C:\Users\hp\pf-home-d
+      -> C:\dev\projects\portfolio-room-worktrees\pf-home-d
+  C:\Users\hp\pf-redirect
+      -> C:\dev\projects\portfolio-room-worktrees\pf-redirect
+  C:\Users\hp\pf-release
+      -> C:\dev\projects\portfolio-room-worktrees\pf-release
+  C:\Users\hp\pf-security
+      -> C:\dev\projects\portfolio-room-worktrees\pf-security
+  C:\Users\hp\pf-truescale
+      -> C:\dev\projects\portfolio-room-worktrees\pf-truescale
+  C:\Users\hp\pf-prod
+      -> C:\dev\projects\pf-prod
+  C:\Users\hp\OneDrive\Desktop\new-focuslock
+      -> C:\dev\projects\focuslock
+  C:\Users\hp\blackscreen
+      -> C:\dev\projects\blackout
+  C:\Users\hp\OneDrive\Desktop\password_manager
+      -> C:\dev\projects\password-manager
+  C:\Users\hp\OneDrive\Desktop\gaze-voice
+      -> C:\dev\projects\gaze-voice
+  C:\Users\hp\OneDrive\Desktop\gaze-tests
+      -> C:\dev\projects\gaze-voice\qa\reports
+  C:\Users\hp\OneDrive\Desktop\phone-test
+      -> C:\dev\projects\gaze-voice\qa\phone
+  C:\Users\hp\expense-tracker
+      -> C:\dev\projects\expense-tracker
+  C:\Users\hp\expense-tracker-backups
+      -> C:\dev\projects\expense-tracker-backups
+  C:\Users\hp\OneDrive\Desktop\comparison
+      -> C:\dev\projects\basketprice
+  C:\Users\hp\portfolio
+      -> C:\dev\extras\portfolio
+  C:\Users\hp\visionfinalwebsite
+      -> C:\dev\extras\visionfinalwebsite
+  C:\Users\hp\OneDrive\Desktop\random sites\vision-website
+      -> C:\dev\extras\vision-website
+  C:\Users\hp\OneDrive\Desktop\random sites\rasfinalwebsite
+      -> C:\dev\extras\raswebsite
+  C:\Users\hp\kerabeaute-desktop-homepage
+      -> C:\dev\extras\kerabeaute-desktop-homepage
+  C:\Users\hp\OneDrive\Desktop\random sites\valentines
+      -> C:\dev\extras\valentines
+  C:\Users\hp\rove-period-tracker
+      -> C:\dev\extras\period-tracker
+  C:\Users\hp\reliability-intelligence-platform
+      -> C:\dev\extras\reliability-intelligence-platform
+  C:\Users\hp\OneDrive\Desktop\random sites\artemis
+      -> C:\dev\extras\artemis
+  C:\Users\hp\OneDrive\Desktop\random sites\new-website
+      -> C:\dev\extras\new-website
+  C:\Users\hp\OneDrive\Desktop\random sites\portfolio2
+      -> C:\dev\extras\portfolio2
+  C:\Users\hp\OneDrive\Desktop\random sites\uipexpt
+      -> C:\dev\extras\uipexpt
+  C:\Users\hp\OneDrive\Desktop\random sites\test
+      -> C:\dev\extras\test
+  C:\Users\hp\OneDrive\Desktop\random sites\aiusecasewebsite
+      -> C:\dev\extras\aiusecasewebsite
+  C:\Users\hp\OneDrive\Desktop\random sites\hackathons
+      -> C:\dev\extras\hackathons
+  C:\Users\hp\OneDrive\Desktop\investment-test
+      -> C:\dev\extras\investment-test
+  C:\Users\hp\OneDrive\Desktop\cryptochain
+      -> C:\dev\extras\cryptochain
+  C:\Users\hp\OneDrive\Desktop\aqi
+      -> C:\dev\extras\aqi
+  C:\Users\hp\OneDrive\Documents\vayu-drishti-v2fe
+      -> C:\dev\extras\vayu-drishti-v2fe
+  C:\Users\hp\OneDrive\Desktop\railone
+      -> C:\dev\extras\railone
+  C:\Users\hp\OneDrive\Documents\myjioapp
+      -> C:\dev\extras\myjioapp
+  C:\Users\hp\OneDrive\Desktop\PC-Tuneup
+      -> C:\dev\extras\pc-tuneup
+  C:\Users\hp\OneDrive\Documents\Arduino
+      -> C:\dev\extras\arduino
+  C:\Users\hp\tanttu
+      -> C:\dev\extras\tanttu
+  C:\Users\hp\OneDrive\Desktop\random sites\my-portfolio
+      -> C:\dev\scratch\my-portfolio
+  C:\Users\hp\OneDrive\Desktop\random sites\vision new website
+      -> C:\dev\scratch\vision new website
+  C:\Users\hp\OneDrive\Desktop\random sites\vision website
+      -> C:\dev\scratch\vision website
+  C:\Users\hp\OneDrive\Documents\GitHub
+      -> C:\dev\scratch\GitHub-outer
+  C:\Users\hp\tmpscripts
+      -> C:\dev\scratch\tmpscripts
+  C:\Users\hp\silly-backup
+      -> C:\dev\scratch\silly-backup
+  C:\Users\hp\whisper_work
+      -> C:\dev\scratch\whisper_work
+  C:\Users\hp\tmp-homed
+      -> C:\dev\scratch\tmp-homed
+  C:\Users\hp\pf-edit
+      -> C:\dev\scratch\pf-edit
+  C:\Users\hp\pf-lh
+      -> C:\dev\scratch\pf-lh
+  C:\Users\hp\pf-scratch
+      -> C:\dev\scratch\pf-scratch
+  C:\Users\hp\pf-shots
+      -> C:\dev\scratch\pf-shots
+  C:\Users\hp\pf-resume-build
+      -> C:\dev\scratch\pf-resume-build
+  C:\Users\hp\pf-dist-base
+      -> C:\dev\scratch\pf-dist-base
+  C:\Users\hp\src
+      -> C:\dev\scratch\home-src
+  C:\Users\hp\public
+      -> C:\dev\scratch\home-public
+  C:\Users\hp\OneDrive\Documents\New project
+      -> C:\dev\scratch\New project
+  C:\Users\hp\OneDrive\Desktop\hermes
+      -> C:\dev\scratch\hermes
+  C:\Users\hp\env-vault
+      -> C:\dev\_vault\env-vault
+  remove if empty: C:\Users\hp\Downloads\beyond_hosted
+  remove if empty: C:\Users\hp\Downloads\final_hexfence (2)\final_hexfence
+  remove if empty: C:\Users\hp\Downloads\final_hexfence (2)
+
+=== 5. Git fixes
+  worktree repair C:\dev\college\wp2lab  (9 worktrees: ai_data_flow_mapping, ai_use_case_report, implement_express_router_lab, implement_express_routing, import_uip_experiments, miniproject_backend_node_sql, run_codebase_locally, security_ai_use_case, test_figma_desktop_pat)
+  worktree repair C:\dev\projects\portfolio-room  (7 worktrees: docs-and-source-tracking-7dff75, pf-askfix, pf-home-d, pf-redirect, pf-release, pf-security, pf-truescale)
+  add 'qa/' to C:\dev\projects\gaze-voice\.git\info\exclude
+  add 'blender/' to C:\dev\collab\crane-sim\.git\info\exclude
+  git reset (unstage only, files untouched) in C:\dev\extras\visionfinalwebsite
+
+=== 6. Rewrite old paths in project notes (CLAUDE.md, AGENTS.md, handoffs, .bat/.ps1/.vbs, .vscode/.claude json)
+      1 x C:\dev\collab\DarkSentinel\.vscode\settings.json
+      1 x C:\dev\internship\job-hunt\.claude\handoffs\20261117-1633-internship.md
+      1 x C:\dev\internship\job-hunt\apply\handoffs\2026-11-09-claude-code.md
+      1 x C:\dev\internship\job-hunt\rivo\scroll-brief.md
+      3 x C:\dev\college\wp2lab\start-mongo.bat
+      1 x C:\dev\college\wp2lab\.agents\BRIEFING.md
+      1 x C:\dev\college\wp2lab\.agents\ORIGINAL_REQUEST.md
+      1 x C:\dev\college\wp2lab\.agents\auditor_1\BRIEFING.md
+      7 x C:\dev\college\wp2lab\.agents\auditor_1\DISPATCH.md
+      1 x C:\dev\college\wp2lab\.agents\challenger_1\BRIEFING.md
+      7 x C:\dev\college\wp2lab\.agents\challenger_1\DISPATCH.md
+      1 x C:\dev\college\wp2lab\.agents\challenger_1\handoff.md
+      1 x C:\dev\college\wp2lab\.agents\challenger_2\BRIEFING.md
+      2 x C:\dev\college\wp2lab\.agents\challenger_2\DISPATCH.md
+      6 x C:\dev\college\wp2lab\.agents\challenger_2_final\BRIEFING.md
+      8 x C:\dev\college\wp2lab\.agents\challenger_2_final\DISPATCH.md
+      1 x C:\dev\college\wp2lab\.agents\explorer_survey_1\BRIEFING.md
+      8 x C:\dev\college\wp2lab\.agents\explorer_survey_1\DISPATCH.md
+      1 x C:\dev\college\wp2lab\.agents\explorer_survey_2\BRIEFING.md
+      8 x C:\dev\college\wp2lab\.agents\explorer_survey_2\DISPATCH.md
+      1 x C:\dev\college\wp2lab\.agents\explorer_survey_3\BRIEFING.md
+      8 x C:\dev\college\wp2lab\.agents\explorer_survey_3\DISPATCH.md
+     10 x C:\dev\college\wp2lab\.agents\orchestrator\BRIEFING.md
+      3 x C:\dev\college\wp2lab\.agents\orchestrator\DISPATCH.md
+      1 x C:\dev\college\wp2lab\.agents\reviewer_1\BRIEFING.md
+      7 x C:\dev\college\wp2lab\.agents\reviewer_1\DISPATCH.md
+      3 x C:\dev\college\wp2lab\.agents\reviewer_1\handoff.md
+      5 x C:\dev\college\wp2lab\.agents\reviewer_2\BRIEFING.md
+      7 x C:\dev\college\wp2lab\.agents\reviewer_2\DISPATCH.md
+      1 x C:\dev\college\wp2lab\.agents\sentinel\BRIEFING.md
+      1 x C:\dev\college\wp2lab\.agents\teamwork\ORIGINAL_REQUEST.md
+      7 x C:\dev\college\wp2lab\.agents\teamwork\orchestrator\BRIEFING.md
+      3 x C:\dev\college\wp2lab\.agents\teamwork\orchestrator\DISPATCH.md
+      3 x C:\dev\college\wp2lab\.agents\teamwork\sentinel\BRIEFING.md
+      1 x C:\dev\college\wp2lab\.agents\teamwork\teamwork_preview_explorer_survey_1\BRIEFING.md
+      3 x C:\dev\college\wp2lab\.agents\teamwork\teamwork_preview_explorer_survey_1\DISPATCH.md
+      1 x C:\dev\college\wp2lab\.agents\teamwork\teamwork_preview_explorer_survey_1\handoff.md
+      2 x C:\dev\college\wp2lab\.agents\teamwork\teamwork_preview_explorer_survey_1\init.md
+      1 x C:\dev\college\wp2lab\.agents\teamwork\teamwork_preview_explorer_survey_1\survey_report.md
+      1 x C:\dev\college\wp2lab\.agents\teamwork\teamwork_preview_explorer_survey_2\BRIEFING.md
+      3 x C:\dev\college\wp2lab\.agents\teamwork\teamwork_preview_explorer_survey_2\DISPATCH.md
+      2 x C:\dev\college\wp2lab\.agents\teamwork\teamwork_preview_explorer_survey_2\handoff.md
+      2 x C:\dev\college\wp2lab\.agents\teamwork\teamwork_preview_explorer_survey_2\init.md
+      1 x C:\dev\college\wp2lab\.agents\teamwork\teamwork_preview_explorer_survey_3\BRIEFING.md
+      3 x C:\dev\college\wp2lab\.agents\teamwork\teamwork_preview_explorer_survey_3\DISPATCH.md
+      3 x C:\dev\college\wp2lab\.agents\teamwork\teamwork_preview_explorer_survey_3\handoff.md
+      2 x C:\dev\college\wp2lab\.agents\teamwork\teamwork_preview_explorer_survey_3\init.md
+      1 x C:\dev\college\wp2lab\.agents\teamwork\teamwork_preview_test_writer_e2e\BRIEFING.md
+      5 x C:\dev\college\wp2lab\.agents\teamwork\teamwork_preview_test_writer_e2e\DISPATCH.md
+      2 x C:\dev\college\wp2lab\.agents\teamwork\teamwork_preview_test_writer_e2e\init.md
+      1 x C:\dev\college\wp2lab\.agents\teamwork\worker_m1_ambient\BRIEFING.md
+      4 x C:\dev\college\wp2lab\.agents\teamwork\worker_m1_ambient\DISPATCH.md
+      2 x C:\dev\college\wp2lab\.agents\teamwork\worker_m1_ambient\init.md
+      1 x C:\dev\college\wp2lab\.agents\teamwork\worker_m2_hero\BRIEFING.md
+      6 x C:\dev\college\wp2lab\.agents\teamwork\worker_m2_hero\DISPATCH.md
+      2 x C:\dev\college\wp2lab\.agents\teamwork\worker_m2_hero\init.md
+      1 x C:\dev\college\wp2lab\.agents\teamwork\worker_m3_launch\BRIEFING.md
+      5 x C:\dev\college\wp2lab\.agents\teamwork\worker_m3_launch\DISPATCH.md
+      2 x C:\dev\college\wp2lab\.agents\teamwork\worker_m3_launch\init.md
+      1 x C:\dev\college\wp2lab\.agents\teamwork\worker_m4_ttc_downlink\BRIEFING.md
+      5 x C:\dev\college\wp2lab\.agents\teamwork\worker_m4_ttc_downlink\DISPATCH.md
+      2 x C:\dev\college\wp2lab\.agents\teamwork\worker_m4_ttc_downlink\init.md
+      1 x C:\dev\college\wp2lab\.agents\teamwork\worker_m5_telemetry_engine\BRIEFING.md
+      5 x C:\dev\college\wp2lab\.agents\teamwork\worker_m5_telemetry_engine\DISPATCH.md
+      2 x C:\dev\college\wp2lab\.agents\teamwork\worker_m5_telemetry_engine\init.md
+      1 x C:\dev\college\wp2lab\.agents\test_writer_e2e\BRIEFING.md
+      8 x C:\dev\college\wp2lab\.agents\test_writer_e2e\DISPATCH.md
+      5 x C:\dev\college\wp2lab\.agents\victory_auditor\BRIEFING.md
+      3 x C:\dev\college\wp2lab\.agents\victory_auditor\DISPATCH.md
+      1 x C:\dev\college\wp2lab\.agents\worker_m1_nav\BRIEFING.md
+      6 x C:\dev\college\wp2lab\.agents\worker_m1_nav\DISPATCH.md
+      1 x C:\dev\college\wp2lab\.agents\worker_m2_hero\BRIEFING.md
+      5 x C:\dev\college\wp2lab\.agents\worker_m2_hero\DISPATCH.md
+      1 x C:\dev\college\wp2lab\.agents\worker_m3_chapters\BRIEFING.md
+      6 x C:\dev\college\wp2lab\.agents\worker_m3_chapters\DISPATCH.md
+      1 x C:\dev\college\wp2lab\.agents\worker_m4_scroll\BRIEFING.md
+      6 x C:\dev\college\wp2lab\.agents\worker_m4_scroll\DISPATCH.md
+      1 x C:\dev\college\wp2lab\.agents\worker_m4_scroll\handoff.md
+      5 x C:\dev\college\wp2lab\.agents\worker_m5_remediation\BRIEFING.md
+      8 x C:\dev\college\wp2lab\.agents\worker_m5_remediation\DISPATCH.md
+      1 x C:\dev\college\wp2lab\.agents\worker_m5_remediation\handoff.md
+      2 x C:\dev\college\wp2lab-experiments\delightful-pythagoras\scratch\convert_dhruv.ps1
+      1 x C:\dev\college\wp2lab-experiments\delightful-pythagoras\scratch\convert_final_submission.ps1
+      2 x C:\dev\college\wp2lab-experiments\delightful-pythagoras\scratch\convert_mann.ps1
+      1 x C:\dev\college\wp2lab-experiments\delightful-pythagoras\scripts\check_word.ps1
+      6 x C:\dev\college\wp2lab-experiments\delightful-pythagoras\scripts\convert_all_to_pdf.ps1
+      1 x C:\dev\college\tomatoapp\.agents\teamwork\BRIEFING.md
+      1 x C:\dev\college\tomatoapp\.agents\teamwork\ORIGINAL_REQUEST.md
+      1 x C:\dev\college\tomatoapp\.agents\teamwork\auditor_m1_1\BRIEFING.md
+      5 x C:\dev\college\tomatoapp\.agents\teamwork\auditor_m1_1\DISPATCH.md
+      1 x C:\dev\college\tomatoapp\.agents\teamwork\challenger_m1_1\BRIEFING.md
+      5 x C:\dev\college\tomatoapp\.agents\teamwork\challenger_m1_1\DISPATCH.md
+      7 x C:\dev\college\tomatoapp\.agents\teamwork\challenger_m1_1\handoff.md
+      1 x C:\dev\college\tomatoapp\.agents\teamwork\challenger_m1_2\BRIEFING.md
+      4 x C:\dev\college\tomatoapp\.agents\teamwork\challenger_m1_2\DISPATCH.md
+      1 x C:\dev\college\tomatoapp\.agents\teamwork\challenger_m1_2\handoff.md
+      2 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_m1_1\BRIEFING.md
+      5 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_m1_1\DISPATCH.md
+     10 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_m1_1\handoff.md
+      2 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_m1_1\notebook_plan.md
+      1 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_m1_2\BRIEFING.md
+      5 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_m1_2\DISPATCH.md
+      3 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_m1_2\handoff.md
+      1 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_m1_2\scaffolding_plan.md
+      1 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_m1_3\assets_plan.md
+      1 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_m1_3\BRIEFING.md
+      5 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_m1_3\DISPATCH.md
+      2 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_m1_3\handoff.md
+      1 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_m1_it2_1\BRIEFING.md
+      6 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_m1_it2_1\DISPATCH.md
+      1 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_m1_it2_1\handoff.md
+      1 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_m1_it2_2\BRIEFING.md
+      6 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_m1_it2_2\DISPATCH.md
+      1 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_m1_it2_2\handoff.md
+      3 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_m1_it2_2\verifier_fix_plan.md
+      1 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_m1_it2_3\BRIEFING.md
+      6 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_m1_it2_3\DISPATCH.md
+      2 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_survey_2\BRIEFING.md
+      5 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_survey_2\DISPATCH.md
+      2 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_survey_2\environment_survey_report.md
+      2 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_survey_2\handoff.md
+      1 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_survey_2\progress.md
+      8 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_survey_3\BRIEFING.md
+      5 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_survey_3\DISPATCH.md
+      3 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_survey_3\handoff.md
+      2 x C:\dev\college\tomatoapp\.agents\teamwork\explorer_survey_3\ml_survey_report.md
+      4 x C:\dev\college\tomatoapp\.agents\teamwork\orchestrator\BRIEFING.md
+      4 x C:\dev\college\tomatoapp\.agents\teamwork\orchestrator\DISPATCH.md
+      1 x C:\dev\college\tomatoapp\.agents\teamwork\reviewer_m1_1\BRIEFING.md
+      5 x C:\dev\college\tomatoapp\.agents\teamwork\reviewer_m1_1\DISPATCH.md
+      1 x C:\dev\college\tomatoapp\.agents\teamwork\reviewer_m1_1\handoff.md
+      1 x C:\dev\college\tomatoapp\.agents\teamwork\reviewer_m1_2\BRIEFING.md
+      5 x C:\dev\college\tomatoapp\.agents\teamwork\reviewer_m1_2\DISPATCH.md
+      3 x C:\dev\college\tomatoapp\.agents\teamwork\reviewer_m1_2\handoff.md
+      1 x C:\dev\college\tomatoapp\.agents\teamwork\spec_miner_survey_1\BRIEFING.md
+      4 x C:\dev\college\tomatoapp\.agents\teamwork\spec_miner_survey_1\DISPATCH.md
+      3 x C:\dev\college\tomatoapp\.agents\teamwork\spec_miner_survey_1\handoff.md
+      1 x C:\dev\college\tomatoapp\.agents\teamwork\test_writer_e2e\BRIEFING.md
+      6 x C:\dev\college\tomatoapp\.agents\teamwork\test_writer_e2e\DISPATCH.md
+      4 x C:\dev\college\tomatoapp\.agents\teamwork\test_writer_e2e\handoff.md
+      1 x C:\dev\college\tomatoapp\.agents\teamwork\worker_m1\BRIEFING.md
+     14 x C:\dev\college\tomatoapp\.agents\teamwork\worker_m1\DISPATCH.md
+      1 x C:\dev\college\tomatoapp\.agents\teamwork\worker_m1\handoff.md
+      2 x C:\dev\college\tomatoapp\docs\UI_OVERHAUL_PLAN.md
+      4 x C:\dev\projects\portfolio-room\.claude\DECISIONS.md
+      4 x C:\dev\projects\portfolio-room\.claude\launch.json
+      1 x C:\dev\projects\portfolio-room\.claude\SITE-FLAGS.md
+      4 x C:\dev\projects\portfolio-room\.claude\handoffs\20261115-0418-portfolio.md
+      1 x C:\dev\projects\portfolio-room\.claude\overnight\20261114-audit.md
+      6 x C:\dev\projects\portfolio-room\.claude\overnight\20261114-queue.md
+      2 x C:\dev\projects\portfolio-room\.claude\overnight\20261115-queue.md
+      3 x C:\dev\projects\portfolio-room\.claude\overnight\20261115-report.md
+      1 x C:\dev\projects\portfolio-room\apps\focuslock\PORTFOLIO.md
+      1 x C:\dev\projects\portfolio-room\apps\fraud\PORTFOLIO.md
+      2 x C:\dev\projects\portfolio-room\docs\HANDOFF.md
+      4 x C:\dev\projects\portfolio-room\docs\PROJECTS-MAP.md
+      1 x C:\dev\projects\portfolio-room\docs\archive\AFTER-HOURS-HANDOFF.md
+      2 x C:\dev\projects\portfolio-room\docs\archive\HANDOFF-2026-09-25.md
+      1 x C:\dev\projects\portfolio-room\docs\archive\HANDOFF-2026-11-01.md
+      1 x C:\dev\projects\portfolio-room\docs\archive\HANDOFF-OPUS-2026-10-08.md
+      4 x C:\dev\projects\portfolio-room\docs\archive\PROMPT-FABLE-ROUND2.md
+      1 x C:\dev\projects\portfolio-room\docs\archive\PROMPT-GEMINI-CONTACT-VERIFY.md
+      1 x C:\dev\projects\portfolio-room\docs\archive\PROMPT-R2-GEMINI-SKETCH-PORT.md
+      1 x C:\dev\projects\portfolio-room\docs\archive\PROMPT-R2-SONNET-ROOM-FIXES.md
+      1 x C:\dev\projects\portfolio-room\docs\archive\PROMPT-R3-GEMINI-OS-AND-FOCUSLOCK.md
+      1 x C:\dev\projects\portfolio-room\docs\archive\PROMPT-R3-SONNET-ROOM.md
+      1 x C:\dev\projects\portfolio-room\docs\archive\PROMPT-R4-GEMINI.md
+      1 x C:\dev\projects\portfolio-room\docs\archive\PROMPT-R4-SONNET.md
+      1 x C:\dev\projects\portfolio-room\docs\archive\PROMPT-R5-GEMINI-FRICTION.md
+      1 x C:\dev\projects\portfolio-room\docs\archive\PROMPT-R6-GEMINI-MUSIC-APPS-SHAKE.md
+      5 x C:\dev\projects\portfolio-room\docs\archive\PROMPT-R7-GEMINI-REAL-PROJECT-UIS.md
+      1 x C:\dev\projects\portfolio-room\docs\archive\PROMPT-R8-GEMINI.md
+      3 x C:\dev\projects\portfolio-room\docs\archive\review\gemini-round2.md
+      4 x C:\dev\projects\portfolio-room\docs\archive\review\gemini-round7.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-askfix\apps\focuslock\PORTFOLIO.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-askfix\apps\fraud\PORTFOLIO.md
+      2 x C:\dev\projects\portfolio-room-worktrees\pf-askfix\docs\HANDOFF.md
+      4 x C:\dev\projects\portfolio-room-worktrees\pf-askfix\docs\PROJECTS-MAP.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-askfix\docs\archive\AFTER-HOURS-HANDOFF.md
+      2 x C:\dev\projects\portfolio-room-worktrees\pf-askfix\docs\archive\HANDOFF-2026-09-25.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-askfix\docs\archive\HANDOFF-2026-11-01.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-askfix\docs\archive\HANDOFF-OPUS-2026-10-08.md
+      4 x C:\dev\projects\portfolio-room-worktrees\pf-askfix\docs\archive\PROMPT-FABLE-ROUND2.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-askfix\docs\archive\PROMPT-GEMINI-CONTACT-VERIFY.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-askfix\docs\archive\PROMPT-R2-GEMINI-SKETCH-PORT.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-askfix\docs\archive\PROMPT-R2-SONNET-ROOM-FIXES.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-askfix\docs\archive\PROMPT-R3-GEMINI-OS-AND-FOCUSLOCK.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-askfix\docs\archive\PROMPT-R3-SONNET-ROOM.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-askfix\docs\archive\PROMPT-R4-GEMINI.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-askfix\docs\archive\PROMPT-R4-SONNET.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-askfix\docs\archive\PROMPT-R5-GEMINI-FRICTION.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-askfix\docs\archive\PROMPT-R6-GEMINI-MUSIC-APPS-SHAKE.md
+      5 x C:\dev\projects\portfolio-room-worktrees\pf-askfix\docs\archive\PROMPT-R7-GEMINI-REAL-PROJECT-UIS.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-askfix\docs\archive\PROMPT-R8-GEMINI.md
+      3 x C:\dev\projects\portfolio-room-worktrees\pf-askfix\docs\archive\review\gemini-round2.md
+      4 x C:\dev\projects\portfolio-room-worktrees\pf-askfix\docs\archive\review\gemini-round7.md
+      2 x C:\dev\projects\portfolio-room-worktrees\pf-home-d\AGENTS.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-home-d\apps\focuslock\PORTFOLIO.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-home-d\apps\fraud\PORTFOLIO.md
+      2 x C:\dev\projects\portfolio-room-worktrees\pf-home-d\docs\HANDOFF.md
+      4 x C:\dev\projects\portfolio-room-worktrees\pf-home-d\docs\PROJECTS-MAP.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-home-d\docs\archive\AFTER-HOURS-HANDOFF.md
+      2 x C:\dev\projects\portfolio-room-worktrees\pf-home-d\docs\archive\HANDOFF-2026-09-25.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-home-d\docs\archive\HANDOFF-2026-11-01.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-home-d\docs\archive\HANDOFF-OPUS-2026-10-08.md
+      4 x C:\dev\projects\portfolio-room-worktrees\pf-home-d\docs\archive\PROMPT-FABLE-ROUND2.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-home-d\docs\archive\PROMPT-GEMINI-CONTACT-VERIFY.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-home-d\docs\archive\PROMPT-R2-GEMINI-SKETCH-PORT.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-home-d\docs\archive\PROMPT-R2-SONNET-ROOM-FIXES.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-home-d\docs\archive\PROMPT-R3-GEMINI-OS-AND-FOCUSLOCK.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-home-d\docs\archive\PROMPT-R3-SONNET-ROOM.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-home-d\docs\archive\PROMPT-R4-GEMINI.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-home-d\docs\archive\PROMPT-R4-SONNET.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-home-d\docs\archive\PROMPT-R5-GEMINI-FRICTION.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-home-d\docs\archive\PROMPT-R6-GEMINI-MUSIC-APPS-SHAKE.md
+      5 x C:\dev\projects\portfolio-room-worktrees\pf-home-d\docs\archive\PROMPT-R7-GEMINI-REAL-PROJECT-UIS.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-home-d\docs\archive\PROMPT-R8-GEMINI.md
+      3 x C:\dev\projects\portfolio-room-worktrees\pf-home-d\docs\archive\review\gemini-round2.md
+      4 x C:\dev\projects\portfolio-room-worktrees\pf-home-d\docs\archive\review\gemini-round7.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-redirect\apps\focuslock\PORTFOLIO.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-redirect\apps\fraud\PORTFOLIO.md
+      2 x C:\dev\projects\portfolio-room-worktrees\pf-redirect\docs\HANDOFF.md
+      4 x C:\dev\projects\portfolio-room-worktrees\pf-redirect\docs\PROJECTS-MAP.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-redirect\docs\archive\AFTER-HOURS-HANDOFF.md
+      2 x C:\dev\projects\portfolio-room-worktrees\pf-redirect\docs\archive\HANDOFF-2026-09-25.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-redirect\docs\archive\HANDOFF-2026-11-01.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-redirect\docs\archive\HANDOFF-OPUS-2026-10-08.md
+      4 x C:\dev\projects\portfolio-room-worktrees\pf-redirect\docs\archive\PROMPT-FABLE-ROUND2.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-redirect\docs\archive\PROMPT-GEMINI-CONTACT-VERIFY.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-redirect\docs\archive\PROMPT-R2-GEMINI-SKETCH-PORT.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-redirect\docs\archive\PROMPT-R2-SONNET-ROOM-FIXES.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-redirect\docs\archive\PROMPT-R3-GEMINI-OS-AND-FOCUSLOCK.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-redirect\docs\archive\PROMPT-R3-SONNET-ROOM.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-redirect\docs\archive\PROMPT-R4-GEMINI.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-redirect\docs\archive\PROMPT-R4-SONNET.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-redirect\docs\archive\PROMPT-R5-GEMINI-FRICTION.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-redirect\docs\archive\PROMPT-R6-GEMINI-MUSIC-APPS-SHAKE.md
+      5 x C:\dev\projects\portfolio-room-worktrees\pf-redirect\docs\archive\PROMPT-R7-GEMINI-REAL-PROJECT-UIS.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-redirect\docs\archive\PROMPT-R8-GEMINI.md
+      3 x C:\dev\projects\portfolio-room-worktrees\pf-redirect\docs\archive\review\gemini-round2.md
+      4 x C:\dev\projects\portfolio-room-worktrees\pf-redirect\docs\archive\review\gemini-round7.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-release\AGENTS.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-release\apps\focuslock\PORTFOLIO.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-release\apps\fraud\PORTFOLIO.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-release\docs\HANDOFF.md
+      4 x C:\dev\projects\portfolio-room-worktrees\pf-release\docs\PROJECTS-MAP.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-release\docs\archive\AFTER-HOURS-HANDOFF.md
+      2 x C:\dev\projects\portfolio-room-worktrees\pf-release\docs\archive\HANDOFF-2026-09-25.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-release\docs\archive\HANDOFF-OPUS-2026-10-08.md
+      4 x C:\dev\projects\portfolio-room-worktrees\pf-release\docs\archive\PROMPT-FABLE-ROUND2.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-release\docs\archive\PROMPT-GEMINI-CONTACT-VERIFY.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-release\docs\archive\PROMPT-R2-GEMINI-SKETCH-PORT.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-release\docs\archive\PROMPT-R2-SONNET-ROOM-FIXES.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-release\docs\archive\PROMPT-R3-GEMINI-OS-AND-FOCUSLOCK.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-release\docs\archive\PROMPT-R3-SONNET-ROOM.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-release\docs\archive\PROMPT-R4-GEMINI.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-release\docs\archive\PROMPT-R4-SONNET.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-release\docs\archive\PROMPT-R5-GEMINI-FRICTION.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-release\docs\archive\PROMPT-R6-GEMINI-MUSIC-APPS-SHAKE.md
+      5 x C:\dev\projects\portfolio-room-worktrees\pf-release\docs\archive\PROMPT-R7-GEMINI-REAL-PROJECT-UIS.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-release\docs\archive\PROMPT-R8-GEMINI.md
+      3 x C:\dev\projects\portfolio-room-worktrees\pf-release\docs\archive\review\gemini-round2.md
+      4 x C:\dev\projects\portfolio-room-worktrees\pf-release\docs\archive\review\gemini-round7.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-security\apps\focuslock\PORTFOLIO.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-security\apps\fraud\PORTFOLIO.md
+      2 x C:\dev\projects\portfolio-room-worktrees\pf-security\docs\HANDOFF.md
+      4 x C:\dev\projects\portfolio-room-worktrees\pf-security\docs\PROJECTS-MAP.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-security\docs\archive\AFTER-HOURS-HANDOFF.md
+      2 x C:\dev\projects\portfolio-room-worktrees\pf-security\docs\archive\HANDOFF-2026-09-25.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-security\docs\archive\HANDOFF-2026-11-01.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-security\docs\archive\HANDOFF-OPUS-2026-10-08.md
+      4 x C:\dev\projects\portfolio-room-worktrees\pf-security\docs\archive\PROMPT-FABLE-ROUND2.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-security\docs\archive\PROMPT-GEMINI-CONTACT-VERIFY.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-security\docs\archive\PROMPT-R2-GEMINI-SKETCH-PORT.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-security\docs\archive\PROMPT-R2-SONNET-ROOM-FIXES.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-security\docs\archive\PROMPT-R3-GEMINI-OS-AND-FOCUSLOCK.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-security\docs\archive\PROMPT-R3-SONNET-ROOM.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-security\docs\archive\PROMPT-R4-GEMINI.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-security\docs\archive\PROMPT-R4-SONNET.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-security\docs\archive\PROMPT-R5-GEMINI-FRICTION.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-security\docs\archive\PROMPT-R6-GEMINI-MUSIC-APPS-SHAKE.md
+      5 x C:\dev\projects\portfolio-room-worktrees\pf-security\docs\archive\PROMPT-R7-GEMINI-REAL-PROJECT-UIS.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-security\docs\archive\PROMPT-R8-GEMINI.md
+      3 x C:\dev\projects\portfolio-room-worktrees\pf-security\docs\archive\review\gemini-round2.md
+      4 x C:\dev\projects\portfolio-room-worktrees\pf-security\docs\archive\review\gemini-round7.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-truescale\AGENTS.md
+      2 x C:\dev\projects\portfolio-room-worktrees\pf-truescale\HANDOFF-PROMPT-2026-11-08.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-truescale\apps\focuslock\PORTFOLIO.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-truescale\apps\fraud\PORTFOLIO.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-truescale\docs\HANDOFF.md
+      4 x C:\dev\projects\portfolio-room-worktrees\pf-truescale\docs\PROJECTS-MAP.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-truescale\docs\archive\AFTER-HOURS-HANDOFF.md
+      2 x C:\dev\projects\portfolio-room-worktrees\pf-truescale\docs\archive\HANDOFF-2026-09-25.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-truescale\docs\archive\HANDOFF-OPUS-2026-10-08.md
+      4 x C:\dev\projects\portfolio-room-worktrees\pf-truescale\docs\archive\PROMPT-FABLE-ROUND2.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-truescale\docs\archive\PROMPT-GEMINI-CONTACT-VERIFY.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-truescale\docs\archive\PROMPT-R2-GEMINI-SKETCH-PORT.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-truescale\docs\archive\PROMPT-R2-SONNET-ROOM-FIXES.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-truescale\docs\archive\PROMPT-R3-GEMINI-OS-AND-FOCUSLOCK.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-truescale\docs\archive\PROMPT-R3-SONNET-ROOM.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-truescale\docs\archive\PROMPT-R4-GEMINI.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-truescale\docs\archive\PROMPT-R4-SONNET.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-truescale\docs\archive\PROMPT-R5-GEMINI-FRICTION.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-truescale\docs\archive\PROMPT-R6-GEMINI-MUSIC-APPS-SHAKE.md
+      5 x C:\dev\projects\portfolio-room-worktrees\pf-truescale\docs\archive\PROMPT-R7-GEMINI-REAL-PROJECT-UIS.md
+      1 x C:\dev\projects\portfolio-room-worktrees\pf-truescale\docs\archive\PROMPT-R8-GEMINI.md
+      3 x C:\dev\projects\portfolio-room-worktrees\pf-truescale\docs\archive\review\gemini-round2.md
+      4 x C:\dev\projects\portfolio-room-worktrees\pf-truescale\docs\archive\review\gemini-round7.md
+      1 x C:\dev\projects\pf-prod\apps\focuslock\PORTFOLIO.md
+      1 x C:\dev\projects\pf-prod\apps\fraud\PORTFOLIO.md
+      2 x C:\dev\projects\pf-prod\docs\HANDOFF.md
+      4 x C:\dev\projects\pf-prod\docs\PROJECTS-MAP.md
+      1 x C:\dev\projects\pf-prod\docs\archive\AFTER-HOURS-HANDOFF.md
+      2 x C:\dev\projects\pf-prod\docs\archive\HANDOFF-2026-09-25.md
+      1 x C:\dev\projects\pf-prod\docs\archive\HANDOFF-2026-11-01.md
+      1 x C:\dev\projects\pf-prod\docs\archive\HANDOFF-OPUS-2026-10-08.md
+      4 x C:\dev\projects\pf-prod\docs\archive\PROMPT-FABLE-ROUND2.md
+      1 x C:\dev\projects\pf-prod\docs\archive\PROMPT-GEMINI-CONTACT-VERIFY.md
+      1 x C:\dev\projects\pf-prod\docs\archive\PROMPT-R2-GEMINI-SKETCH-PORT.md
+      1 x C:\dev\projects\pf-prod\docs\archive\PROMPT-R2-SONNET-ROOM-FIXES.md
+      1 x C:\dev\projects\pf-prod\docs\archive\PROMPT-R3-GEMINI-OS-AND-FOCUSLOCK.md
+      1 x C:\dev\projects\pf-prod\docs\archive\PROMPT-R3-SONNET-ROOM.md
+      1 x C:\dev\projects\pf-prod\docs\archive\PROMPT-R4-GEMINI.md
+      1 x C:\dev\projects\pf-prod\docs\archive\PROMPT-R4-SONNET.md
+      1 x C:\dev\projects\pf-prod\docs\archive\PROMPT-R5-GEMINI-FRICTION.md
+      1 x C:\dev\projects\pf-prod\docs\archive\PROMPT-R6-GEMINI-MUSIC-APPS-SHAKE.md
+      5 x C:\dev\projects\pf-prod\docs\archive\PROMPT-R7-GEMINI-REAL-PROJECT-UIS.md
+      1 x C:\dev\projects\pf-prod\docs\archive\PROMPT-R8-GEMINI.md
+      3 x C:\dev\projects\pf-prod\docs\archive\review\gemini-round2.md
+      4 x C:\dev\projects\pf-prod\docs\archive\review\gemini-round7.md
+      1 x C:\dev\projects\password-manager\CLAUDE.md
+     20 x C:\dev\projects\password-manager\README.md
+     21 x C:\dev\projects\password-manager\docs\ISSUES_LOG_INDEX.md
+      1 x C:\dev\projects\password-manager\docs\SETUP_GUIDE.md
+      1 x C:\dev\projects\gaze-voice\qa\reports\FULL-TEST.md
+      3 x C:\dev\projects\gaze-voice\qa\reports\TESTER-BRIEF.md
+      1 x C:\dev\projects\basketprice\.agents\ORIGINAL_REQUEST.md
+     10 x C:\dev\projects\basketprice\.agents\orchestrator_1\BRIEFING.md
+      5 x C:\dev\projects\basketprice\.agents\orchestrator_1\DISPATCH.md
+     10 x C:\dev\projects\basketprice\.agents\sentinel\BRIEFING.md
+      1 x C:\dev\projects\basketprice\.agents\teamwork_preview_auditor_m1_1\BRIEFING.md
+      6 x C:\dev\projects\basketprice\.agents\teamwork_preview_auditor_m1_1\DISPATCH.md
+      6 x C:\dev\projects\basketprice\.agents\teamwork_preview_challenger_m1_1\DISPATCH.md
+      6 x C:\dev\projects\basketprice\.agents\teamwork_preview_challenger_m1_2\DISPATCH.md
+      1 x C:\dev\projects\basketprice\.agents\teamwork_preview_explorer_survey_1\BRIEFING.md
+      2 x C:\dev\projects\basketprice\.agents\teamwork_preview_explorer_survey_1\DISPATCH.md
+      1 x C:\dev\projects\basketprice\.agents\teamwork_preview_explorer_survey_2\BRIEFING.md
+      7 x C:\dev\projects\basketprice\.agents\teamwork_preview_explorer_survey_2\DISPATCH.md
+      1 x C:\dev\projects\basketprice\.agents\teamwork_preview_explorer_survey_3\BRIEFING.md
+      1 x C:\dev\projects\basketprice\.agents\teamwork_preview_explorer_survey_3\DISPATCH.md
+      1 x C:\dev\projects\basketprice\.agents\teamwork_preview_reviewer_m1_1\BRIEFING.md
+      6 x C:\dev\projects\basketprice\.agents\teamwork_preview_reviewer_m1_1\DISPATCH.md
+      1 x C:\dev\projects\basketprice\.agents\teamwork_preview_reviewer_m1_2\BRIEFING.md
+      6 x C:\dev\projects\basketprice\.agents\teamwork_preview_reviewer_m1_2\DISPATCH.md
+      2 x C:\dev\projects\basketprice\.agents\teamwork_preview_reviewer_m1_2\handoff.md
+      1 x C:\dev\projects\basketprice\.agents\teamwork_preview_test_writer_e2e_1\BRIEFING.md
+      8 x C:\dev\projects\basketprice\.agents\teamwork_preview_test_writer_e2e_1\DISPATCH.md
+      1 x C:\dev\projects\basketprice\.agents\teamwork_preview_worker_m1_1\BRIEFING.md
+      7 x C:\dev\projects\basketprice\.agents\teamwork_preview_worker_m1_1\DISPATCH.md
+      1 x C:\dev\projects\basketprice\.agents\teamwork_preview_worker_m1_1\handoff.md
+      1 x C:\dev\projects\basketprice\.claude\handoffs\20261113-2305-comparison.md
+      1 x C:\dev\projects\basketprice\.claude\overnight\20261114-queue.md
+      1 x C:\dev\projects\basketprice\.local\CODEX-GOAL-2.md
+      1 x C:\dev\projects\basketprice\.local\CODEX-GOAL-3.md
+      1 x C:\dev\projects\basketprice\.local\CODEX-GOAL-4.md
+      1 x C:\dev\projects\basketprice\.local\CODEX-GOAL-5.md
+      1 x C:\dev\projects\basketprice\.local\CODEX-GOAL.md
+      1 x C:\dev\projects\basketprice\.local\codex-r3-last.md
+      1 x C:\dev\projects\basketprice\.local\gemini-food-checks.ps1
+      1 x C:\dev\projects\basketprice\.local\GEMINI-GOAL.md
+      1 x C:\dev\projects\basketprice\.local\gemini-native-inspect.ps1
+      1 x C:\dev\projects\basketprice\.local\gemini-phone-broker.ps1
+      3 x C:\dev\extras\investment-test\participant_prompts\CLAUDE_CODE.md
+      3 x C:\dev\extras\investment-test\participant_prompts\CODEX.md
+      1 x C:\dev\extras\investment-test\participant_prompts\COMMON_BRIEF.md
+      3 x C:\dev\extras\investment-test\participant_prompts\GEMINI_ANTIGRAVITY.md
+      1 x C:\dev\extras\investment-test\participant_workspaces\antigravity\run_cycle.bat
+      1 x C:\dev\extras\investment-test\participant_workspaces\antigravity\run_silent.vbs
+      1 x C:\dev\extras\investment-test\participant_workspaces\claude\RUNBOOK.md
+      5 x C:\dev\extras\railone\README.md
+      1 x C:\dev\extras\railone\docs\README.md
+      1 x C:\dev\extras\pc-tuneup\admin1.ps1
+      1 x C:\dev\extras\pc-tuneup\audit.md
+      1 x C:\dev\extras\pc-tuneup\cleanup.ps1
+      1 x C:\dev\extras\pc-tuneup\restorepoint.ps1
+      1 x C:\dev\extras\pc-tuneup\.claude\DECISIONS.md
+      1 x C:\dev\extras\pc-tuneup\scripts\admin.ps1
+      1 x C:\dev\extras\pc-tuneup\scripts\admin2.ps1
+      1 x C:\dev\extras\pc-tuneup\scripts\clean1.ps1
+      1 x C:\dev\extras\pc-tuneup\scripts\scanA.ps1
+     40 x C:\dev\scratch\silly-backup\root\AGENTS_EXPERIMENT_INTEGRATION_GUIDE.md
+      7 x C:\dev\scratch\silly-backup\root\design.md
+      1 x C:\dev\scratch\silly-backup\root\ORIGINAL_REQUEST.md
+  1013 paths in 393 files
+
+=== 7. Rewrite old paths in Claude app/CLI data and tool config
+      23 x C:\Users\hp\.claude.json
+       1 x C:\Users\hp\.arduinoIDE\arduino-cli.yaml
+       1 x C:\Users\hp\OneDrive\Documents\ArduinoData\preferences.txt
+       5 x C:\Users\hp\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\ccd-session-presets.json
+      40 x C:\Users\hp\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\claude_desktop_config.json
+      61 x C:\Users\hp\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\git-worktrees.json
+       4 x C:\Users\hp\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\remote-control-state.json
+       1 x C:\Users\hp\.claude\scheduled-tasks\claude-pt-final\SKILL.md
+       1 x C:\Users\hp\.claude\scheduled-tasks\claude-pt-final-2\SKILL.md
+       1 x C:\Users\hp\.claude\scheduled-tasks\claude-pt-fri-late\SKILL.md
+       1 x C:\Users\hp\.claude\scheduled-tasks\claude-pt-nse-close\SKILL.md
+       1 x C:\Users\hp\.claude\scheduled-tasks\claude-pt-nse-close-2\SKILL.md
+       1 x C:\Users\hp\.claude\scheduled-tasks\claude-pt-nse-mid\SKILL.md
+       1 x C:\Users\hp\.claude\scheduled-tasks\claude-pt-nse-mid-2\SKILL.md
+       1 x C:\Users\hp\.claude\scheduled-tasks\claude-pt-nse-open\SKILL.md
+       1 x C:\Users\hp\.claude\scheduled-tasks\claude-pt-nse-open-2\SKILL.md
+       1 x C:\Users\hp\.claude\scheduled-tasks\claude-pt-precutoff\SKILL.md
+       1 x C:\Users\hp\.claude\scheduled-tasks\claude-pt-precutoff-2\SKILL.md
+       1 x C:\Users\hp\.claude\scheduled-tasks\claude-pt-smoke\SKILL.md
+       1 x C:\Users\hp\.claude\scheduled-tasks\claude-pt-us-late\SKILL.md
+       1 x C:\Users\hp\.claude\scheduled-tasks\claude-pt-us-late-2\SKILL.md
+       1 x C:\Users\hp\.claude\scheduled-tasks\claude-pt-us-open\SKILL.md
+       1 x C:\Users\hp\.claude\scheduled-tasks\claude-pt-us-open-2\SKILL.md
+       1 x C:\Users\hp\.claude\scheduled-tasks\claude-pt-weekend\SKILL.md
+       1 x C:\Users\hp\.claude\scheduled-tasks\claude-pt-weekend-2\SKILL.md
+       2 x C:\Users\hp\.claude\scheduled-tasks\overnight-wake-20261114-comparison\SKILL.md
+       3 x C:\Users\hp\.claude\scheduled-tasks\portfolio-overnight-backup-20261114\SKILL.md
+       2 x C:\Users\hp\.claude\scheduled-tasks\portfolio-overnight-wake-20261115\SKILL.md
+  1062 paths in 183 files (session records are among them; 232 session files checked)
+
+=== 8. Rename ~\.claude\projects folders
+  C--Users-hp-Documents-antigravity-silly-heisenberg
+      -> C--dev-college-wp2lab
+  C--Users-hp-OneDrive-Desktop-PC-Tuneup
+      -> C--dev-extras-pc-tuneup
+  C--Users-hp-OneDrive-Desktop-comparison
+      -> C--dev-projects-basketprice
+  C--Users-hp-OneDrive-Desktop-cryptochain
+      -> C--dev-extras-cryptochain
+  C--Users-hp-OneDrive-Desktop-gaze-voice
+      -> C--dev-projects-gaze-voice
+  C--Users-hp-OneDrive-Desktop-internship
+      -> C--dev-internship-job-hunt
+  C--Users-hp-OneDrive-Desktop-investment-test
+      -> C--dev-extras-investment-test
+  C--Users-hp-OneDrive-Desktop-mlminiproj
+      -> C--dev-college-mlminiproj
+  C--Users-hp-OneDrive-Desktop-new-focuslock--claude-worktrees-category-budgets-ee4610
+      -> C--dev-projects-focuslock--claude-worktrees-category-budgets-ee4610
+  C--Users-hp-OneDrive-Desktop-password-manager
+      -> C--dev-projects-password-manager
+  C--Users-hp-OneDrive-Desktop-password-manager--claude-worktrees-fix-audit-2026-10-76cc97
+      -> C--dev-projects-password-manager--claude-worktrees-fix-audit-2026-10-76cc97
+  C--Users-hp-OneDrive-Desktop-railone
+      -> C--dev-extras-railone
+  C--Users-hp-OneDrive-Desktop-random-sites-portfolio
+      -> C--dev-projects-portfolio-room
+  C--Users-hp-OneDrive-Desktop-random-sites-portfolio--claude-worktrees-docs-and-source-tracking-7dff75
+      -> C--dev-projects-portfolio-room--claude-worktrees-docs-and-source-tracking-7dff75
+  C--Users-hp-OneDrive-Desktop-tomatoapp
+      -> C--dev-college-tomatoapp
+  C--Users-hp-blackscreen
+      -> C--dev-projects-blackout
+  C--Users-hp-pf-security
+      -> C--dev-projects-portfolio-room-worktrees-pf-security
+  C--Users-hp-pf-truescale
+      -> C--dev-projects-portfolio-room-worktrees-pf-truescale
+  c--Users-hp-OneDrive-Desktop-aqi
+      -> C--dev-extras-aqi
+  c--Users-hp-OneDrive-Desktop-linkbuilding
+      -> C--dev-internship-linkbuilding
+  c--Users-hp-OneDrive-Desktop-new-focuslock
+      -> C--dev-projects-focuslock
+  c--Users-hp-OneDrive-Desktop-outreach
+      -> C--dev-internship-blink-email-automation
+  c--Users-hp-expense-tracker
+      -> C--dev-projects-expense-tracker
+
+=== 9. Windows task + shortcuts
+  AntigravityTraderAuto: wscript.exe|C:\Users\hp\OneDrive\Desktop\investment-test\participant_workspaces\antigravity\run_silent.vbs|
+      -> wscript.exe|C:\dev\extras\investment-test\participant_workspaces\antigravity\run_silent.vbs|
+  VayuDrishti-StationCapture: already disabled and points at a folder that no longer exists; left alone
+  C:\Users\hp\OneDrive\Desktop\AI Trading Lab Dashboard.lnk -> C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "C:\dev\extras\investment-test\scripts\open-dashboard.ps1"
+  C:\Users\hp\OneDrive\Desktop\blink Dashboard - Open.lnk -> C:\WINDOWS\system32\wscript.exe "C:\dev\internship\linkbuilding\ops\open_dashboard.vbs"
+  C:\Users\hp\OneDrive\Desktop\blink Dashboard - Restart.lnk -> C:\dev\internship\linkbuilding\ops\restart_dashboard.bat 
+  C:\Users\hp\OneDrive\Desktop\blink Dashboard - Start.lnk -> C:\WINDOWS\system32\wscript.exe "C:\dev\internship\linkbuilding\ops\run_hidden.vbs"
+  C:\Users\hp\OneDrive\Desktop\blink Dashboard - Stop.lnk -> C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -WindowStyle Hidden -ExecutionPolicy Bypass -File "C:\dev\internship\linkbuilding\ops\stop_dashboard.ps1"
+  C:\Users\hp\OneDrive\Desktop\Shield Vault.lnk -> C:\dev\projects\password-manager\release\Shield Vault\Shield Vault.exe
+
+=== Not handled (by design)
+  - Antigravity chat history (~\.gemini\antigravity) is not rewritten; its worktrees stay and are repaired above.
+  - VS Code / Cursor / GitHub Desktop 'recent' lists will show old paths; reopen from C:\dev.
+  - ArduinoData, venvs (mitmproxy-venv, whisper_env), Codex, Downloads leftovers stay where they are.
+
+DRY RUN ONLY - nothing was changed.
