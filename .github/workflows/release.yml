@@ -65,6 +65,23 @@ jobs:
         working-directory: android
         run: ./gradlew assembleRelease
 
+      # Refuse to publish an APK signed with the Android debug key or with the
+      # retired release key, whose keystore is public in this repo's history
+      # (tags v0.3.0 and v0.3.1). See "Signing key history" in docs/UPDATES.md.
+      - name: Check the APK signing certificate
+        run: |
+          apk=android/app/build/outputs/apk/release/app-release.apk
+          apksigner="$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -n 1)/apksigner"
+          "$apksigner" verify --print-certs "$apk" | tee certs.txt
+          if grep -q "CN=Android Debug" certs.txt; then
+            echo "::error::APK is signed with the Android debug key. Not publishing."
+            exit 1
+          fi
+          if grep -qi "50d7474f231ac88c65078fd40b02730351b994e91dc501ce14dc31e07d7aee15" certs.txt; then
+            echo "::error::APK is signed with the retired release key. Set the KEYSTORE_* secrets to the new key."
+            exit 1
+          fi
+
       - name: Compute APK checksum
         working-directory: android/app/build/outputs/apk/release
         run: sha256sum app-release.apk | cut -d ' ' -f1 > app-release.apk.sha256
