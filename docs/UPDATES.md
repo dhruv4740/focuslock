@@ -44,6 +44,25 @@ can no longer be signed with the same key, and Android will refuse to install
 an update signed with a different key over the existing app (users would have
 to uninstall and lose local data first).
 
+### Signing key history
+
+The first release keystore was committed to this repo by mistake on
+2026-07-17 (commit `19674be`) and untracked on 2026-11-09 (commit `c705c5e`).
+It is still readable in the history and in the `v0.3.0` and `v0.3.1` tags,
+and releases v0.3.0 and v0.3.1 were signed with it. Its certificate SHA-256
+digest is:
+
+```
+50d7474f231ac88c65078fd40b02730351b994e91dc501ce14dc31e07d7aee15
+```
+
+Treat that key as retired. `release.yml` refuses to publish an APK signed with
+it, or with the Android debug key. Android does not install an update signed
+with a different key, so an install of v0.3.1 or earlier has to be uninstalled
+before a release signed with the new key will install. Removing the file from
+history would not make the old key private again, because the tags and
+release builds have been public since July.
+
 ## Versioning
 
 Use one semver number per release, tagged `vX.Y.Z` on GitHub.
