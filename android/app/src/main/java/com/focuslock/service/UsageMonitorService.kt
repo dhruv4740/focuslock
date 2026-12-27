@@ -198,7 +198,7 @@ class UsageMonitorService : Service() {
     // Last foreground package the usage-stats poller saw, and the end of its last query window.
     private var polledForegroundPackage: String? = null
     private var lastPollQueryEndMs = 0L
-    private var protectionDegraded = false
+    private var missingPermission: MissingPermission? = null
     private var isLockOverlayActive = false
     private var isFrictionOverlayActive = false
 
@@ -898,28 +898,49 @@ class UsageMonitorService : Service() {
     }
 
     private fun checkProtectionHealth() {
-        val accessibilityOn = EnforcementChecks.readStatus(this).accessibility
-        if (!accessibilityOn && !protectionDegraded) {
-            protectionDegraded = true
-            notifyProtectionOff()
-            updateForegroundNotification(degraded = true)
-        } else if (accessibilityOn && protectionDegraded) {
-            protectionDegraded = false
-            (getSystemService(NOTIFICATION_SERVICE) as NotificationManager).cancel(NOTIFICATION_WATCHDOG_ID)
-            updateForegroundNotification(degraded = false)
-        } else if (accessibilityOn) {
-            // protectionDegraded is in-memory only: an alert posted before a process
-            // restart would otherwise never be cleared.
+        val status = EnforcementChecks.readStatus(this)
+        // Most serious first: only one alert is shown, for the first thing missing.
+        val missing = when {
+            !status.accessibility -> MissingPermission.ACCESSIBILITY
+            !status.usageAccess -> MissingPermission.USAGE_ACCESS
+            !status.overlay -> MissingPermission.OVERLAY
+            else -> null
+        }
+        if (missing != null) {
+            if (missing != missingPermission) {
+                notifyProtectionOff(missing)
+                updateForegroundNotification(degraded = true)
+            }
+        } else {
+            if (missingPermission != null) updateForegroundNotification(degraded = false)
+            // Always cancel: missingPermission is in-memory only, so an alert posted
+            // before a process restart would otherwise never be cleared.
             (getSystemService(NOTIFICATION_SERVICE) as NotificationManager).cancel(NOTIFICATION_WATCHDOG_ID)
         }
+        missingPermission = missing
     }
 
-    private fun notifyProtectionOff() {
+    private enum class MissingPermission(val settingsAction: String, val text: String) {
+        ACCESSIBILITY(
+            Settings.ACTION_ACCESSIBILITY_SETTINGS,
+            "Accessibility was turned off — tap to re-enable it. Limits and Reels blocking are not enforced right now."
+        ),
+        USAGE_ACCESS(
+            Settings.ACTION_USAGE_ACCESS_SETTINGS,
+            "Usage access was turned off — tap to re-enable it. The overall phone cap cannot be counted right now."
+        ),
+        OVERLAY(
+            Settings.ACTION_MANAGE_OVERLAY_PERMISSION,
+            "Display over other apps was turned off — tap to re-enable it. Block screens may not appear right now."
+        )
+    }
+
+    private fun notifyProtectionOff(missing: MissingPermission) {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
             if (checkSelfPermission(android.Manifest.permission.POST_NOTIFICATIONS) !=
                 android.content.pm.PackageManager.PERMISSION_GRANTED) return
         }
-        val settingsIntent = Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)
+        val settingsIntent = Intent(missing.settingsAction)
             .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         val pendingIntent = android.app.PendingIntent.getActivity(
             this, 0, settingsIntent,
@@ -928,7 +949,7 @@ class UsageMonitorService : Service() {
         val notification = androidx.core.app.NotificationCompat.Builder(this, CHANNEL_ID_ALERTS)
             .setSmallIcon(R.drawable.ic_notification)
             .setContentTitle("⚠️ FocusLock protection is OFF")
-            .setContentText("Accessibility was turned off — tap to re-enable it. Limits and Reels blocking are not enforced right now.")
+            .setContentText(missing.text)
             .setPriority(androidx.core.app.NotificationCompat.PRIORITY_HIGH)
             .setOngoing(true)
             .setContentIntent(pendingIntent)
@@ -1154,7 +1175,7 @@ class UsageMonitorService : Service() {
                 if (degraded) "⚠️ Protection OFF — tap to fix" else "FocusLock is monitoring app usage"
             )
             .setContentText(
-                if (degraded) "Accessibility is disabled — limits and Reels blocking aren't enforced."
+                if (degraded) "A permission is off — some limits aren't enforced."
                 else "Enforcing your focus limits in the background."
             )
             .setPriority(
