@@ -300,25 +300,23 @@ object UpdateChecker {
 
                 activity.runOnUiThread { statusText.text = "Verifying…" }
 
-                if (!info.shaUrl.isNullOrEmpty()) {
-                    val expected = fetchText(info.shaUrl)?.trim()?.split(Regex("\\s+"))?.firstOrNull()?.lowercase()
-                    if (expected != null) {
-                        val actual = try {
-                            sha256Hex(apkFile)
-                        } catch (e: Exception) {
-                            Log.w(TAG, "Hash check failed", e)
-                            null
-                        }
-                        if (actual == null || !actual.equals(expected, ignoreCase = true)) {
-                            Log.w(TAG, "APK checksum mismatch, aborting install")
-                            apkFile.delete()
-                            activity.runOnUiThread {
-                                dialog.dismiss()
-                                Toast.makeText(activity, "Update failed verification", Toast.LENGTH_LONG).show()
-                            }
-                            return@Thread
-                        }
+                // No checksum, or one that cannot be fetched, counts as a failed check.
+                val expected = info.shaUrl?.takeIf { it.isNotEmpty() }
+                    ?.let { fetchText(it) }?.trim()?.split(Regex("\\s+"))?.firstOrNull()
+                val actual = try {
+                    sha256Hex(apkFile)
+                } catch (e: Exception) {
+                    Log.w(TAG, "Hash check failed", e)
+                    null
+                }
+                if (expected.isNullOrEmpty() || !expected.equals(actual, ignoreCase = true)) {
+                    Log.w(TAG, "APK checksum missing or mismatched, aborting install")
+                    apkFile.delete()
+                    activity.runOnUiThread {
+                        dialog.dismiss()
+                        Toast.makeText(activity, "Update failed verification", Toast.LENGTH_LONG).show()
                     }
+                    return@Thread
                 }
 
                 if (!activity.packageManager.canRequestPackageInstalls()) {
