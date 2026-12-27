@@ -356,72 +356,42 @@ object FocusPolicyClient {
         val usageRef = db.collection("users").document(userId)
             .collection("usage_days").document(date)
 
-        Tasks.await(db.runTransaction { tx ->
-            val snap = tx.get(usageRef)
-            if (!snap.exists()) {
-                tx.set(
-                    usageRef,
-                    mapOf("usedMinutes" to durationMinutes, "extensionsUsedToday" to 0, "opensToday" to 1)
-                )
-            } else {
-                val current = snap.getDouble("usedMinutes") ?: 0.0
-                val opens = snap.getLong("opensToday") ?: 0L
-                tx.update(
-                    usageRef,
-                    mapOf("usedMinutes" to current + durationMinutes, "opensToday" to opens + 1)
-                )
-            }
-            null
-        })
-
-        // Additive per-app aggregate (dashboards read this in one shot instead of
-        // scanning events). Merge write — the Windows agent round-trips unknown
-        // fields untouched.
-        Tasks.await(
-            usageRef.set(
-                mapOf("perApp" to mapOf(target to FieldValue.increment(durationMinutes))),
-                SetOptions.merge()
-            )
-        )
-
-        // Per-category budget usage; the total above is still written for every
-        // app so usedMinutes keeps its meaning for the Windows agent.
-        if (categoryId != null) {
-            Tasks.await(
-                usageRef.set(
-                    mapOf("categoryMinutes" to mapOf(categoryId to FieldValue.increment(durationMinutes))),
-                    SetOptions.merge()
-                )
-            )
-        }
-
-        // Hour-of-day bucket for the Insights heatmap. Keyed by the LOCAL hour
-        // this usage was attributed to (same local-date convention as `date`
-        // above) — opportunistic increment alongside the existing usedMinutes
-        // write, not a new write path. Bounded growth: at most 24 keys per
-        // usage_days/{date} doc, and each date is already its own doc (same as
-        // usedMinutes/opensToday/perApp), so no extra retention cap is needed —
-        // it grows exactly as fast as the existing daily-doc scheme already does.
+        // One batch of increments, not a transaction: transactions fail without a
+        // connection, while Firestore saves batched writes on the phone and sends
+        // them once it is back online. Increments also add up correctly when another
+        // device writes in the meantime. All of it lands or none of it does.
+        val inc = FieldValue.increment(durationMinutes)
+        // Hour buckets (Insights heatmap) use the LOCAL hour, like `date` above;
+        // at most 24 keys per day.
         val hour = java.util.Calendar.getInstance().get(java.util.Calendar.HOUR_OF_DAY)
-        Tasks.await(
-            usageRef.set(
-                mapOf("hourlyMinutes" to mapOf(hour.toString() to FieldValue.increment(durationMinutes))),
-                SetOptions.merge()
+        val usage = mutableMapOf<String, Any>(
+            "usedMinutes" to inc,
+            "opensToday" to FieldValue.increment(1),
+            // Creates the field on the day's first write, otherwise leaves it as is.
+            "extensionsUsedToday" to FieldValue.increment(0),
+            "perApp" to mapOf(target to inc),
+            "hourlyMinutes" to mapOf(hour.toString() to inc)
+        )
+        // Per-category budget usage; usedMinutes above still counts every app.
+        if (categoryId != null) usage["categoryMinutes"] = mapOf(categoryId to inc)
+
+        val batch = db.batch()
+        batch.set(usageRef, usage, SetOptions.merge())
+        batch.set(
+            db.collection("users").document(userId).collection("events").document(),
+            mapOf(
+                "type" to "usage",
+                "target" to target,
+                "durationMinutes" to durationMinutes,
+                "startedAt" to startedAt,
+                "timestamp" to endedAt
             )
         )
-
-        val eventData = mapOf(
-            "type" to "usage",
-            "target" to target,
-            "durationMinutes" to durationMinutes,
-            "startedAt" to startedAt,
-            "timestamp" to endedAt
-        )
-        Tasks.await(
-            db.collection("users").document(userId).collection("events").add(eventData)
-        )
-
-        Log.i(TAG, "Synced %.2f min for $target".format(durationMinutes))
+        // Not awaited: offline, the task only completes after reconnecting, and
+        // waiting would block the caller's single network thread until then.
+        batch.commit()
+            .addOnSuccessListener { Log.i(TAG, "Synced %.2f min for $target".format(durationMinutes)) }
+            .addOnFailureListener { Log.w(TAG, "Usage write rejected for $target", it) }
     }
 
     // Retention: `events` is written every session and nothing ever reads it back
